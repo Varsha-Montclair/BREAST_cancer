@@ -1,0 +1,8 @@
+busidata/
+busi_data/
+*.zip
+.DS_Store
+venv/
+__pycache__/
+*.pyc
+*.pth
